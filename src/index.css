@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-red: #FF6B6B;
+  --color-brand-pink: #FF8E8E;
+  --color-brand-teal: #4ECDC4;
+  --color-brand-dark: #2D3436;
+  --color-brand-light: #F7F9FC;
+
+  --animate-pulse-slow: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+:root {
+  font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  background-color: #F7F9FC;
+  color: #2D3436;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
